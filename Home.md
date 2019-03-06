@@ -12,7 +12,3 @@ Installation and requirements are described [here](#Compatibility-and-Installati
 FossilJ was developed and tested Windows 10 using Fiji. To install FossilJ, copy the contents of [link to folder] (FossilJ folder to your ImageJ/plugins directory the refresh ImageJ's plugins with Help->Refresh Menus.
 
 ***
-
-# Licenses and Authorship
-
-FossilJ is intended to be transparent and free. All code and the resulting plugin are licensed under a [AGPLv3 License](https://tldrlegal.com/license/gnu-affero-general-public-license-v3-(agpl-3.0)#summary).
