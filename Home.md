@@ -4,6 +4,7 @@ ImageJ is an open source image analysis software developed by the National Insit
 
 Installation and requirements are described [here](#Compatibility-and-Installation).
 
+**A note to all:** FossilJ is still in active development and may still contain some bugs. If you have any questions or would like to report any malfunctioning, just let us know!
 ***
 
 # Compatibility and Installation
