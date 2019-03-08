@@ -12,3 +12,5 @@ Installation and requirements are described [here](#Compatibility-and-Installati
 FossilJ was developed and tested Windows 10 using Fiji. To install FossilJ, copy the contents of [FossiJ folder] (link here) to your ImageJ/plugins directory the refresh ImageJ's plugins with Help->Refresh Menus.
 
 ***
+### Acknowledgements
+Many thanks to P. Albano and K. de Baets for providing the material for testing this software. 
